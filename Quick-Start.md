@@ -2,7 +2,7 @@
 
 1. Open the Command Palette (`Ctrl`+`Shift`+`P`) and run `Syncify: Upload`.
 2. Click `Login with GitHub`.
-3. Authorize `Syncify` to access your GitHub repositories.
+3. Authorize Syncify to access your GitHub repositories.
 
 If this is your first time using this extension:
 
