@@ -1,6 +1,8 @@
-## Default Settings
+## Configuring Syncify
 
-Syncify provides IntelliSense (in the form of a JSON schema) for its configuration file, which can be accessed by running `Syncify: Open Settings` in the command palette and clicking on the pencil on the bottom right corner.
+To configure Syncify, run `Syncify: Open Settings` in the command palette. This will open a page where you can change most settings using a pretty interface. To open the raw settings file, click on the pencil on the bottom right corner.
+
+## Default Settings
 
 ```json
 {
