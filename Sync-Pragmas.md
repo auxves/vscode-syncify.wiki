@@ -1,4 +1,4 @@
-Syncify supports per-os and per-host inline settings and keybindings by using Sync Pragmas.
+Syncify supports per-os, per-host, and per-env inline settings and keybindings by using Sync Pragmas.
 
 ## Ignoring Certain Settings
 
