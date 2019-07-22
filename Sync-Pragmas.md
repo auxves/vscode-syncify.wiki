@@ -109,13 +109,13 @@ Syncify can check for the existence of environmental variables using [`process.e
 {
   // @sync os=linux host=work-pc
   "python.autoComplete.extraPaths": [
-      "/blah/blah/python2.7/site-packages",
-      "/usr/lib/python2.7/site-packages",
+    "/blah/blah/python2.7/site-packages",
+    "/usr/lib/python2.7/site-packages",
   ],
   // @sync os=windows host=home-pc
   // "python.autoComplete.extraPaths": [
-  //    "C:\\Program Files\\blah\\site-packages",
-  //],
+  //   "C:\\Program Files\\blah\\site-packages",
+  // ],
 }
 
 ```
