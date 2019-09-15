@@ -1,10 +1,25 @@
-[![Build Status](https://travis-ci.com/arnohovhannisyan/Syncify.svg?branch=master)](https://travis-ci.com/arnohovhannisyan/Syncify)
+[![Travis][badge:travis]][link:travis]
 
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/arnohovhannisyan/Syncify/blob/master/LICENSE) 
+[![Version][badge:version]][link:version]
 
-[![Version](https://vsmarketplacebadge.apphb.com/version/arnohovhannisyan.syncify.svg)](https://marketplace.visualstudio.com/items?itemName=arnohovhannisyan.syncify)
+[![Issues][badge:issues]][link:issues]
 
-[![Installs](https://vsmarketplacebadge.apphb.com/installs/arnohovhannisyan.syncify.svg)](https://marketplace.visualstudio.com/items?itemName=arnohovhannisyan.syncify)
+[![License][badge:license]][link:license]
 
-[![Ratings](https://vsmarketplacebadge.apphb.com/rating/arnohovhannisyan.syncify.svg)](https://marketplace.visualstudio.com/items?itemName=arnohovhannisyan.syncify)
+[![Deps][badge:deps]][link:deps]
 
+<!-- Link References -->
+
+[link:travis]: https://travis-ci.com/arnohovhannisyan/vscode-syncify
+[link:version]: https://marketplace.visualstudio.com/items?itemName=arnohovhannisyan.syncify
+[link:issues]: https://github.com/arnohovhannisyan/vscode-syncify/issues
+[link:license]: https://github.com/arnohovhannisyan/vscode-syncify/blob/master/LICENSE
+[link:deps]: https://david-dm.org/arnohovhannisyan/vscode-syncify
+
+<!-- Badge References -->
+
+[badge:travis]: https://img.shields.io/travis/com/arnohovhannisyan/vscode-syncify
+[badge:version]: https://vsmarketplacebadge.apphb.com/version/arnohovhannisyan.syncify.svg
+[badge:issues]: https://img.shields.io/github/issues/arnohovhannisyan/vscode-syncify.svg
+[badge:license]: https://img.shields.io/github/license/arnohovhannisyan/vscode-syncify
+[badge:deps]: https://img.shields.io/david/arnohovhannisyan/vscode-syncify
