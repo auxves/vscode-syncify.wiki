@@ -117,7 +117,6 @@ Syncify can check for the existence of environmental variables using [`process.e
   //   "C:\\Program Files\\blah\\site-packages",
   // ],
 }
-
 ```
 
 ### Keybindings (keybindings.json)
