@@ -24,6 +24,6 @@ SSH can be used to authenticate more securely with your remote repository.
 
 1. Open the Command Palette (`Ctrl`+`Shift`+`P`) and run `Syncify: Upload`.
 2. Click `Edit Configuration`.
-3. Scroll to the bottom and enter your git repository's SSH URL (e.g. `ssh@github.com:username/repository`) into the `Repo URL` field.
+3. Scroll to the bottom and enter your git repository's SSH URL (e.g. `git@github.com:username/repository`) into the `Repo URL` field.
 
 Finally, open the Command Palette (`Ctrl`+`Shift`+`P`) and run `Syncify: Upload` if you just created a repository, or `Syncify: Download` if you've already uploaded your settings before.
