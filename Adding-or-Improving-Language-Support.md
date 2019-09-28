@@ -43,3 +43,4 @@ Currently supported languages:
 2. Both keys and values must be strings. No null/number/array/object.
 3. Use the camel case naming convention for keys. (e.g `doSomething`)
 4. Similar keys should be positioned near each other.
+5. Use this format: `(type) areaUsed.something`
