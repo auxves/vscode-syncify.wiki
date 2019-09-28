@@ -14,7 +14,7 @@ Currently supported languages:
 - [x] Japanese (ja)
 - [x] Korean (ko)
 - [x] Russian (ru)
-- [ ] Bulgarian (bg)
+- [x] Bulgarian (bg)
 - [x] Hungarian (hu)
 - [x] Portuguese (pt-br)
 - [x] Turkish (tr)
