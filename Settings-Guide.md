@@ -49,7 +49,7 @@ This is the method that is used by Syncify to sync your settings.
 
 ```ts
 {
-  "method": "repo" // Available options: "repo", "file"
+  "method": "repo"
 }
 ```
 
