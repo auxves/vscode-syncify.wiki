@@ -1,8 +1,8 @@
 ## Using HTTPS (recommended)
 
 1. Open the Command Palette (`Ctrl`+`Shift`+`P`) and run `Syncify: Upload`.
-2. Click `Login with GitHub`.
-3. Authorize Syncify to access your GitHub repositories.
+2. Click the login button for your preferred provider (GitHub, GitLab, or BitBucket).
+3. Authorize Syncify to access your repositories.
 
 If this is your first time using this extension:
 
@@ -11,8 +11,8 @@ If this is your first time using this extension:
 
 If you have already uploaded our settings before:
 
-4. Enter the name of your existing settings repository in the second text box.
-5. Click `Use This` to register it and click `Close` to return to VSCode.
+4. Click the `List Repositories` button to get a list of your repositories
+5. Click the `Use This` button next to the repository you would like to register.
 
 Finally, open the Command Palette (`Ctrl`+`Shift`+`P`) and run `Syncify: Upload` if you just created a repository, or `Syncify: Download` if you've already uploaded your settings before.
 
