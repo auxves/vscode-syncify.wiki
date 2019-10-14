@@ -20,11 +20,6 @@ To configure Syncify, run `Syncify: Open Settings` in the command palette. This 
   "file": {
     "path": ""
   },
-  "github": {
-    "token": "",
-    "endpoint": "https://github.com",
-    "user": ""
-  },
   "ignoredItems": [
     "**/workspaceStorage",
     "**/globalStorage/state.vscdb*",
@@ -141,62 +136,6 @@ This is the folder that your settings are exported to when using the `File` meth
 {
   "file": {
     "path": "~/Dropbox/syncify"
-  }
-}
-```
-
-## GitHub
-
-These are settings specific to the login process.
-
-```ts
-{
-  "github": {
-    "token": "1a2b3c4d5e...",
-    "endpoint": "https://github.com",
-    "user": "octocat"
-  }
-}
-```
-
-### Token
-
-Type: `string`
-
-This is the token retrieved from GitHub during the login process.
-
-```ts
-{
-  "github": {
-    "token": "1a2b3c4d5e..."
-  }
-}
-```
-
-### Endpoint
-
-Type: `string`
-
-This is the endpoint used during the login process. It can be replaced with a GitHub enterprise URL to use that specific instance.
-
-```ts
-{
-  "github": {
-    "endpoint": "https://github.com"
-  }
-}
-```
-
-### User
-
-Type: `string`
-
-This is the username fetched during the login process.
-
-```ts
-{
-  "github": {
-    "user": "octocat"
   }
 }
 ```
