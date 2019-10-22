@@ -16,6 +16,8 @@ If you have already uploaded our settings before:
 
 Finally, open the Command Palette (`Ctrl`+`Shift`+`P`) and run `Syncify: Upload` if you just created a repository, or `Syncify: Download` if you've already uploaded your settings before.
 
+> Note that this method is only supported on `github.com`, `gitlab.com`, and `bitbucket.org`
+
 ## Using SSH
 
 SSH can be used to authenticate more securely with your remote repository.
