@@ -23,18 +23,12 @@ Currently supported languages:
 
 ### How to support my language?
 
-1. Find your language id [here](https://code.visualstudio.com/docs/getstarted/locales#_available-locales) (e.g `Japanese` > `ja`, `Korean` > `ko`).
-
+1. Find your language id [here](https://code.visualstudio.com/docs/getstarted/locales#_available-locales).
 2. Fork the Syncify repository and start debugging it in VSCode
-
-2. Copy `package.nls.json` and rename it to `package.nls.<your-language>.json`.
-
+2. Copy `package.nls.json` and rename it to `package.nls.<language-id>.json`.
 3. Update the values to accommodate for your language in the new file.
-
 4. Restart the extension and make sure everything works properly.
-
 5. Follow the Localization Checklist.
-
 6. Open a Pull Request with your changes
 
 ### Localization Checklist
