@@ -83,7 +83,13 @@ This is the URL to your `Git` repository.
 
 ### Profiles
 
-Type: `IProfile[]`
+Type:
+```ts
+Array<{
+  branch: string,
+  name: string
+}>
+```
 
 This is the list of profiles used to sync multiple settings.
 
