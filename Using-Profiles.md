@@ -4,7 +4,14 @@ Syncify supports using profiles to have different settings for different occasio
 
 ## Creating a New Profile
 
-To create a new profile:
+### Using the Settings GUI
+
+1. Run `Syncify: Open Settings` in the command palette
+2. Scroll down to the `Repo Syncer -> Profiles` section
+3. Click the `+` button to create a new profile
+4. Fill in the branch and name fields
+
+### Creating it Manually
 
 1. Run `Syncify: Open Settings` in the command palette
 2. Click `Open file in editor`
@@ -23,6 +30,8 @@ To create a new profile:
 
 1. Run `Syncify: Switch profile` in the command palette
 2. Select the profile you want to switch to
+
+> After switching the current profile using the command, Syncify will automatically download the new settings. If this is not what you want, change the current profile manually or using the Settings GUI.
 
 ## Example Configuration
 
