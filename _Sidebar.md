@@ -1,0 +1,8 @@
+- [Quick Start](Quick-Start)
+  - [Settings Guide](Settings-Guide)
+  - [Troubleshooting](Troubleshooting)
+- Features
+  - [Sync Pragmas](Sync-Pragmas)
+  - [Custom Files](Custom-Files)
+  - [Custom Extensions](Syncing-Custom-Extensions)
+  - [Profiles](Using-Profiles)
