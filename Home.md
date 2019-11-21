@@ -1,8 +1,11 @@
-- [Quick Start](Quick-Start)
-  - [Settings Guide](Settings-Guide)
-  - [Troubleshooting](Troubleshooting)
-- Features
-  - [Sync Pragmas](Sync-Pragmas)
-  - [Custom Files](Custom-Files)
-  - [Custom Extensions](Syncing-Custom-Extensions)
-  - [Profiles](Using-Profiles)
+## Quick Start
+
+Visit the [Quick Start Guide](Quick-Start) to get started.
+
+## Settings
+
+Visit the [Settings Guide](Settings-Guide) to learn about configuring Syncify.
+
+## Troubleshooting
+
+Visit the [Troubleshooting Guide](Troubleshooting) to troubleshoot common errors.
