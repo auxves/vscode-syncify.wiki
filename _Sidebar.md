@@ -1,6 +1,7 @@
 - [Quick Start](Quick-Start)
   - [Settings Guide](Settings-Guide)
   - [Troubleshooting](Troubleshooting)
+- [Contributing](Contributing)
 - Features
   - [Sync Pragmas](Sync-Pragmas)
   - [Custom Files](Custom-Files)
