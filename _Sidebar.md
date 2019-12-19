@@ -2,6 +2,7 @@
   - [Settings Guide](Settings-Guide)
   - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
+  - [Language Support](Adding-or-Improving-Language-Support)
 - Features
   - [Sync Pragmas](Sync-Pragmas)
   - [Custom Files](Custom-Files)
