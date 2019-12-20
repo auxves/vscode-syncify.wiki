@@ -6,6 +6,12 @@ Syncify supports syncing extensions that are not in the VSCode Marketplace.
 
 > This folder probably won't exist if this is your first custom extension, in which case you must create it yourself.
 
+> The VSIX file's name should be one of the following:
+> - `publisher.extName.vsix`
+> - `publisher.extName-x.x.x.vsix` (x.x.x is the version)
+>
+> Replace `publisher.extName` with the extension's corresponding details.
+
 2. Upload your changes by running `Syncify: Upload`
 
 ## Removing a Custom Extension
