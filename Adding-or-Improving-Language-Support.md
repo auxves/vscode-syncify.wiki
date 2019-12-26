@@ -5,19 +5,19 @@ All language files should be placed at the extension root folder. They should al
 Currently supported languages: 
 
 - [x] English (en)
-- [x] Simplified Chinese (zh-CN)
+- [ ] Simplified Chinese (zh-CN)
 - [ ] Traditional Chinese (zh-TW)
-- [x] French (fr)
-- [x] German (de)
-- [x] Italian (it)
-- [x] Spanish (es)
-- [x] Japanese (ja)
-- [x] Korean (ko)
-- [x] Russian (ru)
-- [x] Bulgarian (bg)
-- [x] Hungarian (hu)
-- [x] Portuguese (pt-br)
-- [x] Turkish (tr)
+- [ ] French (fr)
+- [ ] German (de)
+- [ ] Italian (it)
+- [ ] Spanish (es)
+- [ ] Japanese (ja)
+- [ ] Korean (ko)
+- [ ] Russian (ru)
+- [ ] Bulgarian (bg)
+- [ ] Hungarian (hu)
+- [ ] Portuguese (pt-br)
+- [ ] Turkish (tr)
 
 `package.nls.json` is the default localization file if your language is not supported.
 
@@ -27,14 +27,4 @@ Currently supported languages:
 2. Fork the Syncify repository and start debugging it in VSCode
 2. Copy `package.nls.json` and rename it to `package.nls.<language-id>.json`.
 3. Update the values to accommodate for your language in the new file.
-4. Restart the extension and make sure everything works properly.
-5. Follow the Localization Checklist.
 6. Open a Pull Request with your changes
-
-### Localization Checklist
-
-1. The language file is a single key-value JSON object. 
-2. Both keys and values must be strings. No null/number/array/object.
-3. Use the camel case naming convention for keys. (e.g `doSomething`)
-4. Similar keys should be positioned near each other.
-5. Use this format: `(type) areaUsed.something`
